@@ -34,7 +34,7 @@ NeighbourLists = "2fcf5ba9-9ed4-57cf-b73f-ff513e316b9c"
 
 [extensions]
 AtomsBaseExt = "AtomsBase"
-NeighbourListsExt = "NeighbourLists"
+NeighbourListsExt = ["NeighbourLists", "AtomsBase"]
 
 [compat]
 ACEbase = "0.4.5"
